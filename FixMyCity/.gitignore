@@ -1,0 +1,19 @@
+# Configuration locale (mots de passe, surcharges)
+config/config.local.php
+
+# Fichiers envoyés par les utilisateurs (on conserve la structure des dossiers)
+public/uploads/*/*
+!public/uploads/*/.gitkeep
+!public/uploads/.htaccess
+
+# Journaux et fichiers temporaires
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+.idea/
+.vscode/
+*.swp

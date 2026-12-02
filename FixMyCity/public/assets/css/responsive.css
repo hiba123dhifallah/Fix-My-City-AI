@@ -1,0 +1,114 @@
+/* ==========================================================================
+   FixMyCity — Adaptation tablette et smartphone
+   ========================================================================== */
+
+@media (max-width: 1200px) {
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .stats-grid-5 { grid-template-columns: repeat(3, 1fr); }
+    .detail-grid { grid-template-columns: minmax(0, 1fr) 320px; }
+    .choice-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 1024px) {
+    /* Navigation publique : menu mobile */
+    .nav-toggle { display: flex; }
+    .nav-menu {
+        position: fixed; top: 72px; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 1rem; padding: 1.25rem 20px 1.75rem;
+        background: var(--white); border-bottom: 1px solid var(--gray-200); box-shadow: var(--shadow-lg);
+        transform: translateY(-12px); opacity: 0; visibility: hidden; transition: transform .3s var(--ease), opacity .3s, visibility .3s;
+        max-height: calc(100vh - 72px); overflow-y: auto;
+    }
+    .nav-menu.open { transform: none; opacity: 1; visibility: visible; }
+    .nav-links { flex-direction: column; }
+    .nav-links a { padding: .8rem .5rem; border-bottom: 1px solid var(--gray-100); border-radius: 0; }
+    .nav-links a::after { display: none; }
+    .nav-actions .btn { flex: 1; }
+
+    .hero-inner, .about-grid { grid-template-columns: 1fr; }
+    .hero-visual { max-width: 560px; margin: 0 auto; }
+    .services-grid, .cards-grid, .grid-cards { grid-template-columns: repeat(2, 1fr); }
+    .steps { grid-template-columns: repeat(2, 1fr); row-gap: 2.5rem; }
+    .step::after { display: none; }
+    .stats-band-grid { grid-template-columns: repeat(3, 1fr); }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .cta-inner { flex-direction: column; text-align: center; }
+
+    /* Tableau de bord : barre latérale escamotable */
+    .sidebar { transform: translateX(-100%); box-shadow: var(--shadow-lg); }
+    .sidebar.open { transform: none; }
+    .sidebar-backdrop { display: block; position: fixed; inset: 0; z-index: 250; background: rgba(13,31,55,.45); opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s; }
+    .sidebar.open + .sidebar-backdrop { opacity: 1; visibility: visible; }
+    .main { margin-left: 0; }
+    .sidebar-toggle { display: inline-flex; }
+    .dash-grid, .dash-grid-equal, .detail-grid, .points-layout { grid-template-columns: 1fr; }
+    .module-hero { grid-template-columns: 1fr; }
+    .module-hero-art { display: none; }
+    .auth-wrapper { grid-template-columns: 1fr; }
+    .auth-aside { display: none; }
+}
+
+@media (max-width: 720px) {
+    body { font-size: 14.5px; }
+    .container { padding: 0 16px; }
+    .hero { padding: 2.5rem 0 3rem; }
+    .hero-actions .btn { width: 100%; }
+    .floating-card { display: none; }
+    .section { padding: 3.5rem 0; }
+    .section-header-row { flex-direction: column; align-items: flex-start; }
+    .services-grid, .cards-grid, .grid-cards, .grid-cards-2, .steps { grid-template-columns: 1fr; }
+    .stats-band-grid { grid-template-columns: repeat(2, 1fr); }
+    .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .about-card.offset { margin-left: 0; }
+    .cta-inner { padding: 2rem 1.5rem; }
+
+    .form-row, .form-row-3 { grid-template-columns: 1fr; }
+    .choice-grid, .choice-grid-3 { grid-template-columns: repeat(2, 1fr); }
+    .stats-grid, .stats-grid-3, .stats-grid-5 { grid-template-columns: 1fr 1fr; gap: .8rem; }
+    .stat-card { flex-direction: column; align-items: flex-start; gap: .6rem; padding: 1rem; }
+    .stat-value { font-size: 1.45rem; }
+    .content { padding: 1.1rem; }
+    .topbar { padding: 0 1rem; }
+    .topbar-date { display: none; }
+    .hide-mobile { display: none !important; }
+    .page-header h1 { font-size: 1.35rem; }
+    .page-header-actions, .page-header-actions .btn { width: 100%; }
+    .welcome-banner { flex-direction: column; align-items: flex-start; padding: 1.4rem; }
+    .filters { flex-direction: column; align-items: stretch; }
+    .filters > *, .filters .search-input { flex: none; width: 100%; }
+    .filters select.form-control { width: 100%; }
+    .complaint-item { flex-wrap: wrap; }
+    .complaint-item-side { flex-direction: row; width: 100%; justify-content: space-between; align-items: center; }
+    .reservation-card { flex-wrap: wrap; }
+    .reservation-actions { flex-direction: row; width: 100%; justify-content: space-between; align-items: center; }
+    .photos-compare { grid-template-columns: 1fr; }
+    .auth-card { padding: 1.6rem 1.25rem; border-radius: 18px; }
+    .auth-main { padding: 4rem 1rem 2rem; }
+    .notif-menu { width: calc(100vw - 2rem); right: -60px; }
+    .modal-dialog { border-radius: 18px; }
+    .status-step span { font-size: .66rem; }
+    .event-hero { height: 220px; }
+    .event-hero-content { padding: 1.2rem; }
+    .pagination { flex-direction: column; }
+
+    /* Tableaux → cartes empilées */
+    .table-responsive thead { display: none; }
+    .table-responsive, .table-responsive tbody, .table-responsive tr, .table-responsive td { display: block; width: 100%; }
+    .table-responsive tr { padding: .8rem 1rem; border-bottom: 1px solid var(--gray-200); }
+    .table-responsive td { padding: .3rem 0; border: 0; display: flex; justify-content: space-between; gap: 1rem; text-align: right; }
+    .table-responsive td::before { content: attr(data-label); font-weight: 600; color: var(--gray-500); font-size: .78rem; text-transform: uppercase; text-align: left; }
+    .table-responsive td.td-main { display: block; text-align: left; }
+    .table-responsive td.td-main::before { display: none; }
+    .table-actions { justify-content: flex-start; flex-wrap: wrap; }
+}
+
+@media (max-width: 420px) {
+    .stats-band-grid { grid-template-columns: 1fr 1fr; }
+    .choice-grid, .choice-grid-3 { grid-template-columns: 1fr 1fr; }
+    .nav-actions { flex-direction: column; }
+}
+
+@media print {
+    .sidebar, .topbar, .toast-container, .btn, .filters, .pagination, .navbar, .site-footer { display: none !important; }
+    .main { margin: 0; }
+    .card { box-shadow: none; }
+}

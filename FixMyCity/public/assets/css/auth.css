@@ -1,0 +1,57 @@
+/* ==========================================================================
+   FixMyCity — Pages d'authentification (connexion, inscription)
+   ========================================================================== */
+
+.layout-auth { background: var(--gray-50); }
+.auth-wrapper { display: grid; grid-template-columns: minmax(380px, 44%) 1fr; min-height: 100vh; }
+
+.auth-aside {
+    position: relative; display: flex; flex-direction: column; padding: 2.5rem 3rem; overflow: hidden;
+    background: linear-gradient(150deg, var(--navy) 0%, var(--navy-700) 55%, #16695a 100%); color: var(--white);
+}
+.auth-aside::before {
+    content: ''; position: absolute; width: 480px; height: 480px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(32,168,117,.45), transparent 65%); top: -160px; right: -200px;
+}
+.auth-aside-content { position: relative; margin: auto 0; max-width: 440px; padding: 2rem 0; }
+.auth-aside h2 { color: var(--white); font-size: clamp(1.6rem, 2.6vw, 2.2rem); font-weight: 800; }
+.auth-aside p { color: rgba(255,255,255,.78); font-size: 1.02rem; }
+.auth-benefits { list-style: none; padding: 0; margin: 1.75rem 0 0; display: grid; gap: .9rem; }
+.auth-benefits li { display: flex; align-items: center; gap: .75rem; color: rgba(255,255,255,.9); }
+.auth-benefits .icon { padding: .45rem; width: 34px; height: 34px; border-radius: 10px; background: rgba(255,255,255,.1); color: #6ee0b2; }
+.auth-illustration { position: relative; width: 78%; max-width: 380px; margin: 0 auto -1rem; opacity: .95; }
+
+.auth-main { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 2.5rem 1.5rem; position: relative; }
+.auth-back { position: absolute; top: 1.5rem; left: 1.5rem; display: inline-flex; align-items: center; gap: .4rem; color: var(--text-muted); font-weight: 500; font-size: .9rem; }
+.auth-back:hover { color: var(--navy); }
+.auth-card { width: 100%; max-width: 520px; background: var(--white); border-radius: 24px; padding: 2.5rem; box-shadow: var(--shadow-lg); border: 1px solid var(--gray-200); }
+.auth-header { margin-bottom: 1.75rem; }
+.auth-header h1 { font-size: 1.75rem; font-weight: 800; margin-bottom: .35rem; }
+.auth-header p { color: var(--text-muted); margin: 0; }
+.auth-icon { display: inline-flex; padding: .8rem; border-radius: 14px; background: var(--green-light); color: var(--green-700); margin-bottom: 1rem; }
+.auth-icon .icon { width: 26px; height: 26px; }
+.auth-switch { text-align: center; margin: 1.5rem 0 0; color: var(--text-muted); font-size: .92rem; }
+.auth-switch a { font-weight: 600; display: inline-flex; align-items: center; gap: .3rem; }
+.small-link { font-size: .82rem; font-weight: 500; }
+
+/* Indicateur de robustesse du mot de passe */
+.strength { height: 5px; background: var(--gray-100); border-radius: 99px; margin-top: .5rem; overflow: hidden; }
+.strength-bar { display: block; height: 100%; width: 0; border-radius: 99px; transition: width .35s var(--ease), background .35s; }
+.strength[data-level="1"] .strength-bar { width: 25%; background: var(--red); }
+.strength[data-level="2"] .strength-bar { width: 50%; background: var(--amber); }
+.strength[data-level="3"] .strength-bar { width: 75%; background: #84cc16; }
+.strength[data-level="4"] .strength-bar { width: 100%; background: var(--green); }
+
+/* Comptes de démonstration */
+.demo-accounts { margin-top: 1.5rem; padding: .9rem 1rem; background: var(--gray-50); border: 1px dashed var(--gray-300); border-radius: 12px; font-size: .85rem; }
+.demo-accounts summary { cursor: pointer; font-weight: 600; color: var(--navy); display: flex; align-items: center; gap: .4rem; list-style: none; }
+.demo-accounts summary::-webkit-details-marker { display: none; }
+.demo-accounts ul { list-style: none; padding: 0; margin: .75rem 0 .5rem; display: grid; gap: .4rem; }
+.demo-accounts button {
+    width: 100%; display: flex; justify-content: space-between; gap: .5rem; text-align: left; padding: .5rem .7rem;
+    border: 1px solid var(--gray-200); border-radius: 9px; background: var(--white); font-size: .82rem; color: var(--text-muted);
+    transition: border-color .2s, background .2s;
+}
+.demo-accounts button:hover { border-color: var(--green); background: var(--green-light); }
+.demo-accounts strong { color: var(--navy); }
+.demo-accounts small { color: var(--gray-400); }

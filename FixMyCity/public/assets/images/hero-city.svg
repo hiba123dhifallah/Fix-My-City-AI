@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" width="560" height="460" role="img" aria-label="Ville intelligente">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8F7F0"/>
+      <stop offset="1" stop-color="#F5F7FA"/>
+    </linearGradient>
+    <linearGradient id="bld" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1E4373"/>
+      <stop offset="1" stop-color="#142D4E"/>
+    </linearGradient>
+    <linearGradient id="bld2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2C5A92"/>
+      <stop offset="1" stop-color="#1E4373"/>
+    </linearGradient>
+    <linearGradient id="phone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#EEF2F7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fond -->
+  <circle cx="290" cy="215" r="200" fill="url(#sky)"/>
+  <circle cx="440" cy="90" r="34" fill="#FFD166" opacity=".9"/>
+
+  <!-- Bâtiments arrière -->
+  <g fill="url(#bld2)" opacity=".55">
+    <rect x="110" y="120" width="56" height="230" rx="6"/>
+    <rect x="380" y="140" width="62" height="210" rx="6"/>
+    <rect x="300" y="90" width="48" height="260" rx="6"/>
+  </g>
+
+  <!-- Bâtiments avant -->
+  <g fill="url(#bld)">
+    <rect x="150" y="170" width="80" height="180" rx="8"/>
+    <rect x="240" y="120" width="70" height="230" rx="8"/>
+    <rect x="330" y="190" width="86" height="160" rx="8"/>
+  </g>
+  <!-- Fenêtres -->
+  <g fill="#7FD3B2">
+    <rect x="165" y="190" width="14" height="14" rx="2"/><rect x="190" y="190" width="14" height="14" rx="2"/><rect x="165" y="215" width="14" height="14" rx="2" opacity=".5"/><rect x="190" y="215" width="14" height="14" rx="2"/>
+    <rect x="165" y="240" width="14" height="14" rx="2"/><rect x="190" y="240" width="14" height="14" rx="2" opacity=".5"/><rect x="165" y="265" width="14" height="14" rx="2" opacity=".5"/><rect x="190" y="265" width="14" height="14" rx="2"/>
+    <rect x="255" y="140" width="12" height="16" rx="2"/><rect x="280" y="140" width="12" height="16" rx="2" opacity=".5"/><rect x="255" y="168" width="12" height="16" rx="2"/><rect x="280" y="168" width="12" height="16" rx="2"/>
+    <rect x="255" y="196" width="12" height="16" rx="2" opacity=".5"/><rect x="280" y="196" width="12" height="16" rx="2"/><rect x="255" y="224" width="12" height="16" rx="2"/><rect x="280" y="224" width="12" height="16" rx="2" opacity=".5"/>
+    <rect x="345" y="210" width="16" height="12" rx="2"/><rect x="372" y="210" width="16" height="12" rx="2"/><rect x="345" y="234" width="16" height="12" rx="2" opacity=".5"/><rect x="372" y="234" width="16" height="12" rx="2"/>
+    <rect x="345" y="258" width="16" height="12" rx="2"/><rect x="372" y="258" width="16" height="12" rx="2" opacity=".5"/>
+  </g>
+
+  <!-- Sol et route -->
+  <rect x="60" y="345" width="460" height="18" rx="9" fill="#20A875"/>
+  <rect x="60" y="363" width="460" height="38" rx="6" fill="#263445"/>
+  <g stroke="#F5F7FA" stroke-width="4" stroke-linecap="round" stroke-dasharray="20 18">
+    <line x1="80" y1="382" x2="500" y2="382"/>
+  </g>
+
+  <!-- Arbres -->
+  <g>
+    <rect x="96" y="300" width="6" height="48" fill="#8B5E34"/>
+    <circle cx="99" cy="292" r="26" fill="#20A875"/>
+    <circle cx="88" cy="300" r="16" fill="#1B9467"/>
+    <rect x="456" y="306" width="6" height="42" fill="#8B5E34"/>
+    <circle cx="459" cy="296" r="24" fill="#20A875"/>
+    <circle cx="470" cy="306" r="14" fill="#1B9467"/>
+  </g>
+
+  <!-- Lampadaire -->
+  <g>
+    <rect x="432" y="250" width="5" height="98" rx="2" fill="#142D4E"/>
+    <path d="M434 252c0-12 18-12 18 0" fill="none" stroke="#142D4E" stroke-width="5"/>
+    <circle cx="452" cy="258" r="7" fill="#FFD166"/>
+  </g>
+
+  <!-- Téléphone avec repère -->
+  <g transform="translate(36 110) rotate(-8)">
+    <rect x="0" y="0" width="112" height="196" rx="18" fill="#142D4E"/>
+    <rect x="7" y="12" width="98" height="172" rx="12" fill="url(#phone)"/>
+    <rect x="16" y="24" width="80" height="62" rx="8" fill="#E8F7F0"/>
+    <path d="M56 32c-9 0-16 7-16 15.6 0 11.6 16 26.4 16 26.4s16-14.8 16-26.4C72 39 65 32 56 32z" fill="#20A875"/>
+    <circle cx="56" cy="47" r="6" fill="#fff"/>
+    <rect x="16" y="96" width="64" height="8" rx="4" fill="#142D4E" opacity=".8"/>
+    <rect x="16" y="112" width="80" height="6" rx="3" fill="#A9B4C2"/>
+    <rect x="16" y="124" width="70" height="6" rx="3" fill="#A9B4C2"/>
+    <rect x="16" y="146" width="80" height="24" rx="12" fill="#20A875"/>
+    <rect x="34" y="155" width="44" height="6" rx="3" fill="#fff"/>
+  </g>
+
+  <!-- Repères flottants -->
+  <g>
+    <path d="M273 52c-10 0-18 8-18 17.5 0 13 18 29.5 18 29.5s18-16.5 18-29.5C291 60 283 52 273 52z" fill="#20A875"/>
+    <circle cx="273" cy="69" r="7" fill="#fff"/>
+    <path d="M497 186c-7 0-13 5.7-13 12.6 0 9.4 13 21.4 13 21.4s13-12 13-21.4c0-6.9-6-12.6-13-12.6z" fill="#F59E0B"/>
+    <circle cx="497" cy="198" r="5" fill="#fff"/>
+  </g>
+
+  <!-- Citoyens -->
+  <g>
+    <circle cx="200" cy="300" r="11" fill="#F4C7A1"/>
+    <path d="M186 345v-22a14 14 0 0 1 28 0v22z" fill="#20A875"/>
+    <circle cx="232" cy="304" r="10" fill="#8D5B3E"/>
+    <path d="M219 345v-20a13 13 0 0 1 26 0v20z" fill="#F59E0B"/>
+    <circle cx="360" cy="302" r="10.5" fill="#F4C7A1"/>
+    <path d="M346 345v-21a14 14 0 0 1 28 0v21z" fill="#2F80ED"/>
+    <rect x="372" y="318" width="12" height="18" rx="3" fill="#142D4E" transform="rotate(-20 378 327)"/>
+  </g>
+
+  <!-- Bulle de confirmation -->
+  <g transform="translate(330 60)">
+    <rect width="130" height="48" rx="14" fill="#fff" stroke="#E2E8F0"/>
+    <circle cx="24" cy="24" r="12" fill="#20A875"/>
+    <path d="M18 24l4 4 8-8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="44" y="15" width="70" height="7" rx="3.5" fill="#142D4E"/>
+    <rect x="44" y="28" width="52" height="6" rx="3" fill="#A9B4C2"/>
+  </g>
+</svg>

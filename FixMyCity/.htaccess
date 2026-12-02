@@ -1,0 +1,12 @@
+# FixMyCity — redirige toutes les requêtes vers le dossier public/
+# Les dossiers app/, config/ et database/ ne sont donc jamais accessibles.
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+<FilesMatch "(^\.|\.(sql|log|ini|bak|md|json|lock)$)">
+    Require all denied
+</FilesMatch>
