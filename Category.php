@@ -20,7 +20,7 @@ final class Category extends Model
 
     public static function options(): array
     {
-        return static::fetchAll('SELECT id, name, icon, color, department_id FROM categories ORDER BY id');
+        return static::fetchAll('SELECT id, name, description, icon, color, department_id FROM categories ORDER BY id');
     }
 
     public static function nameExists(string $name, ?int $exceptId = null): bool
