@@ -31,9 +31,9 @@ $router->post('/deconnexion', [AuthController::class, 'logout'], $any);
 $router->get('/tableau-de-bord', [DashboardController::class, 'redirectByRole'], $any);
 
 // --- Profil & notifications (tous les rôles) --------------------------------
-$router->get('/profil', [UserController::class, 'profile'], $any);
-$router->post('/profil', [UserController::class, 'updateProfile'], $any);
-$router->post('/profil/mot-de-passe', [UserController::class, 'updatePassword'], $any);
+$router->get('/profil', [ProfileController::class, 'show'], $any);
+$router->post('/profil', [ProfileController::class, 'update'], $any);
+$router->post('/profil/mot-de-passe', [ProfileController::class, 'updatePassword'], $any);
 $router->get('/notifications', [DashboardController::class, 'notifications'], $any);
 $router->post('/notifications/tout-lire', [DashboardController::class, 'markAllRead'], $any);
 $router->post('/notifications/{id}/lire', [DashboardController::class, 'markRead'], $any);
